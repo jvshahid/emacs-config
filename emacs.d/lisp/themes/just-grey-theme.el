@@ -106,6 +106,7 @@ Semantic, and Ansi-Color faces are included.")
    ;; Font lock faces
    `(font-lock-builtin-face ((,class (:foreground ,alum-1))))
    `(font-lock-comment-face ((,class (:foreground ,cham-2))))
+   `(font-lock-doc-face ((,class (:foreground ,cham-2))))
    `(font-lock-constant-face ((,class (:foreground ,alum-1))))
    `(font-lock-function-name-face ((,class (:foreground ,alum-1))))
    `(font-lock-keyword-face ((,class (:foreground ,alum-1))))
