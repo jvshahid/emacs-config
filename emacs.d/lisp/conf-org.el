@@ -31,5 +31,3 @@
         '(("t" "Todo" entry (file+headline "~/Dropbox/orgs/todo.org" "Inbox")
            "* TODO %? %^g\n  %a")))
   (add-to-list 'org-agenda-files "~/Dropbox/orgs"))
-
-(define-key global-map "\C-cc" #'org-capture)

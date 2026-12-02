@@ -15,4 +15,8 @@
   ;; Automatically send current file + region when sending code
   (setq agent-shell-context-sources '(files region error line)))
 
+(defhydra agent-shell-hydra (global-map "C-c c")
+  ("t" #'agent-shell-manager-toggle)
+  ("s" #'agent-shell-send-dwim))
+
 ;; --- agent-shell end ---
