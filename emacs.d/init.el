@@ -111,7 +111,7 @@
 (load "prog-c")
 (load "prog-python")
 (load "prog-terraform")
-(load "prog-claude")
+(load "prog-agent-shell")
 (load "prog-tla")
 
 (global-set-key (kbd "C-c r l") #'tldr)
