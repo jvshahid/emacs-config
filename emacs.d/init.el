@@ -54,6 +54,9 @@
         direnv-non-file-modes '(eshell-mode)))
 (direnv-mode)
 
+(straight-use-package 'mise)
+(add-hook 'after-init-hook #'global-mise-mode)
+
 (setq completion-ignore-case t)
 (setq isearch-yank-on-move t)
 (display-time)
