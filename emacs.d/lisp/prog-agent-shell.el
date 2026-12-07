@@ -12,6 +12,10 @@
   (setq agent-shell-prefer-session-resume t
         agent-shell-session-strategy 'prompt)
 
+  ;; Steer mid-turn prompts by default and queue them with the override.
+  (setq agent-shell-busy-submit-default-function #'agent-shell-busy-submit-steer
+        agent-shell-busy-submit-override-function #'agent-shell-busy-submit-queue)
+
   ;; Automatically send current file + region when sending code
   (setq agent-shell-context-sources '(files region error line)))
 
